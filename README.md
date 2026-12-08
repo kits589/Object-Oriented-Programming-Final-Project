@@ -1,6 +1,8 @@
 # A tariff-driven utility billing and consumption anomaly detection system
 
-**Student:** Ariho Justus · **Reg. no.:** S25M19/043 ·
+**Student:** Ariho Justus · 
+**Registration Number:** S25M19/043 ·
+**Access Number:** B35874
 **Programme:** MSc. Data Science and Analytics ·
 **Course:** CSC8101 Object-Oriented Programming
 
